@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+tqdm
+httpx
+openai
